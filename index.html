@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ログイン画面</title>
+          
+<body>
+    <h1>過去問閲覧サイトログイン画面</h1>
+    <h2>ユーザ名とパスワードを入力してください</h2>
+
+     <form action="index.php" method="post">
+            name:<input type="text" name="name" ><br>
+            UserPassword:<input type="password" name="password" value=""><br>
+            designationpassword:<input type="password" name="pass">
+            <input type="submit">
+        </form>
+    <a href="first.html">初回の方はこちら</a>
+<script>
+function goLoginPage(){
+ pass=document.extra.pass.value;
+ if(pass=="1234"){
+  location.href="subjectchoice.html";
+ }else{
+  alert('パスワードが違います');
+ }
+}
+</script>
+
+</body>
+</html>

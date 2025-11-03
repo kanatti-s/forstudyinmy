@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>メインフォーム</title>
+</head>
+<body>
+    <h1>投稿お願いします</h1>
+    <form action="main.php" method="post">
+        <label for="subject">教科を選んでください
+        <select name="subject" id="subject"  ><br><br>
+         <option value="国語Ⅲ">国語Ⅲ</option>
+         <option value="コミュニケーション">コミュニケーション</option>
+         <option value="現代社会">現代社会</option>
+         <option value="微分積分学Ⅱ">微分積分学Ⅱ</option>
+         <option value="解析学Ⅲ">解析学Ⅲ</option>
+         <option value="エネルギー物理学Ⅱ">エネルギー物理学Ⅱ</option>
+         <option value="物理学演習">物理学演習</option>
+         <option value="保健体育Ⅲ">保健体育Ⅲ</option>
+         <option value="英語Ⅲ">英語Ⅲ</option>
+         <option value="グローバル実践英語Ⅲ">グローバル実践英語Ⅲ</option>
+         <option value="集中英語演習">集中英語演習Ⅲ</option>
+         <option value="日本語">日本語</option>
+         <option value="集中日本語演習Ⅲ">集中日本語演習Ⅲ</option>
+         <option value="日本事情">日本事情</option>
+         <option value="自主探究Ⅲ">自主探究Ⅲ</option>
+         <option value="応用物理">応用物理</option>
+         <option value="電磁気学">電磁気学</option>
+         <option value="電気回路">電気回路</option>
+         <option value="電子工学">電子工学</option>
+         <option value="ディジタル回路">ディジタル回路</option>
+         <option value="エネルギー変換工学">エネルギー変換工学</option>
+         <option value="ロボットエレクトロニクス">ロボットエレクトロニクス</option>
+         <option value="実験実習Ⅲ">実験実習Ⅲ</option>
+        </select>
+        </label>   
+        <br>      
+        <label for="kind">種類
+         <select name="kind" id="kind" >
+         <option value="授業の感想">授業の感想</option>
+         <option value="テストの感想">テストの感想</option>
+         <option value="要求（投稿してほしいもの）">要求（投稿してほしいもの）</option>
+         <option value="過去問">過去問</option>
+         <option value="授業解説">授業解説</option>
+         <option value="問題解説">問題解説</option>
+        </select>
+        </label>
+        <br>
+
+        <label for="text">テキスト</label><br>
+        <textarea id="text" name="text" rows="5" required></textarea><br><br>
+        
+        <label for="file">ファイルを投稿する</label>
+        <input type="file" id="file" >
+        <br>
+
+          <label for="fileexplain">ファイルの説明</label><br>
+        <textarea id="fileexplain" name="fileexplain" rows="5" ></textarea>
+
+        
+        <br><br>
+        <input type="submit">投稿する
+    </form>
+    </body>
+</html>
